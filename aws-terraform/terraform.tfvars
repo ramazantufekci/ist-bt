@@ -1,0 +1,8 @@
+vpc_cidr_block= "10.0.0.0/16"
+subnet_cidr_block= "10.0.57.0/24"
+avail_zone= "eu-central-1b"
+env_prefix="dev"
+my_ip="85.85.85.85/32"
+instance_type="t3.micro"
+public_key_location="/home/ramazan/.ssh/id_rsa.pub"
+entry_script="entry-script.sh"
