@@ -4,3 +4,9 @@ terraform.tfstate
 terraform.tfstate.backup
 RT-key-pair.pem
 
+ist_bt
+ist_bt.pub
+
+ist_bt2
+ist_bt2.pub
+
